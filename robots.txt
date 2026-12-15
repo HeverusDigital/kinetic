@@ -18,4 +18,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://www.kinetic.com.br/sitemap.xml
+Sitemap: https://heverusdigital.github.io/kinetic/sitemap.xml

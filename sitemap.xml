@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.kinetic.com.br/</loc>
+    <loc>https://heverusdigital.github.io/kinetic/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://www.kinetic.com.br/img/prod-volt.jpg</image:loc><image:title>KINETIC K-01 VOLT</image:title></image:image>
-    <image:image><image:loc>https://www.kinetic.com.br/img/prod-onyx.jpg</image:loc><image:title>KINETIC K-02 ONYX</image:title></image:image>
+    <image:image><image:loc>https://heverusdigital.github.io/kinetic/img/prod-volt.jpg</image:loc><image:title>KINETIC K-01 VOLT</image:title></image:image>
+    <image:image><image:loc>https://heverusdigital.github.io/kinetic/img/prod-onyx.jpg</image:loc><image:title>KINETIC K-02 ONYX</image:title></image:image>
   </url>
-  <url><loc>https://www.kinetic.com.br/#drop</loc><priority>0.9</priority></url>
-  <url><loc>https://www.kinetic.com.br/#tecnologia</loc><priority>0.7</priority></url>
-  <url><loc>https://www.kinetic.com.br/#avaliacoes</loc><priority>0.7</priority></url>
-  <url><loc>https://www.kinetic.com.br/#faq</loc><priority>0.6</priority></url>
+  <url><loc>https://heverusdigital.github.io/kinetic/#drop</loc><priority>0.9</priority></url>
+  <url><loc>https://heverusdigital.github.io/kinetic/#tecnologia</loc><priority>0.7</priority></url>
+  <url><loc>https://heverusdigital.github.io/kinetic/#avaliacoes</loc><priority>0.7</priority></url>
+  <url><loc>https://heverusdigital.github.io/kinetic/#faq</loc><priority>0.6</priority></url>
 </urlset>
