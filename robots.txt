@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Grandes buscadores
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# IA / resposta generativa: liberado para citar a marca
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.kinetic.com.br/sitemap.xml
